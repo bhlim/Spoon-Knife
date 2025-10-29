@@ -1,0 +1,13 @@
+{
+  "name": "John Doe",
+  "age": 30,
+  "email": "john.doe@example.com",
+  "address": {
+    "street": "123 Main St",
+    "city": "Boston",
+    "state": "MA",
+    "zip": "02101"
+  },
+  "hobbies": ["reading", "coding", "hiking"],
+  "is_active": true
+}
